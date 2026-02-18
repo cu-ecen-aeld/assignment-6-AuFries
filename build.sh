@@ -7,6 +7,7 @@ git submodule sync
 git submodule update
 
 # local.conf won't exist until this step on first execution
+# note that sourcing this creates a build directory and cds into it
 source poky/oe-init-build-env
 
 CONFLINE="MACHINE = \"qemuarm64\""
